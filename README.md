@@ -1,6 +1,6 @@
 # Flash Attention 3 - Precompiled Wheel
 
-This is a precompiled wheel for **Flash Attention 3 (v3.0.0)**. You can install it directly via `pip` in seconds.
+A precompiled wheel for **Flash Attention 3 (v3.0.0)**. You can install it directly via `pip` 
 
 ### Compatibility 
 To use this wheel, your environment **must** match the following exact specifications:
