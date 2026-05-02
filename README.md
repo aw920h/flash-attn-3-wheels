@@ -9,7 +9,10 @@ To use this wheel, your environment **must** match the following exact specifica
 * **OS:** Linux (x86_64)
 * **Python:** 3.10, 3.11, 3.12, or newer (`abi3` compatible)
 * **PyTorch:** `2.x.x`
-* **CUDA:** `12.8`
+* **CUDA:** look for CUDA version in the release
+
+> [!TIP]
+> Some releases have manylinux fixed wheels too, look for wheel notes in the release
 
 ### How to Install
 Download the `.whl` file from the assets below, or install it directly via URL:
