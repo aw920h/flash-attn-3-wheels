@@ -5,10 +5,10 @@ A precompiled wheel for **Flash Attention 3 (v3.0.0)**. You can install it direc
 ### Compatibility 
 To use this wheel, your environment **must** match the following exact specifications:
 
-* **GPU:** NVIDIA Hopper Architecture ONLY (H100, H200, GH200) `sm_90a`
+* **GPU:** NVIDIA Hopper Architecture ONLY (H100, H200) `sm_90a`
 * **OS:** Linux (x86_64)
-* **Python:** 3.9, 3.10, 3.11, 3.12, or newer (`abi3` compatible)
-* **PyTorch:** `2.9.x`
+* **Python:** 3.10, 3.11, 3.12, or newer (`abi3` compatible)
+* **PyTorch:** `2.x.x`
 * **CUDA:** `12.8`
 
 ### How to Install
