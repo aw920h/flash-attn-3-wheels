@@ -18,7 +18,7 @@ Download the `.whl` file from the assets below, or install it directly via URL:
 # Example pip install
 pip install https://github.com/aw920h/flash-attn-3-wheels/releases/download/v3.0.0-torch2.9.1-cu128/flash_attn_3-3.0.0-cp39-abi3-linux_x86_64.whl
 ```
-**Build Environment Details**
+**Build Environment Details** (for the above mentioned wheel):
 - Base Repo: Official Flash Attention hopper branch
 - Torch Version: 2.9.1+cu128
 - NVCC Version: Built using internal PTXAS 12.8.93
