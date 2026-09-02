@@ -1,4 +1,4 @@
-# Flash Attention 3 - Precompiled Wheel
+# Flash Attention 3 - Precompiled Wheel <img align="right" src="https://img.shields.io/github/downloads/aw920h/flash-attn-3-wheels/total?style=for-the-badge&logo=github&color=blue" alt="Downloads" />
 
 This repository contains precompiled wheels for **Flash Attention 3**. You can install it directly via `pip` 
 
